@@ -1,6 +1,6 @@
 # Week 2: Supervised Machine Learning Models
 
-**Internship:** Cognifyz Technologies  
+**Internship:** Yuvalntern  
 **Language:** Python | **Library:** Scikit-learn
 
 ## Project summary
